@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - E-commerce de Tecnología</title>
+    <!-- Integramos Tailwind CSS vía CDN para diseño moderno y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-bold text-2xl text-blue-600">TechStore</span>
+                </div>
+                <!-- Enlaces -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition">Inicio</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition">Catálogo</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition">Ofertas</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition">Contacto</a>
+                </div>
+                <!-- Icono del Carrito -->
+                <div class="flex items-center">
+                    <button class="text-gray-500 hover:text-blue-600 p-2 transition">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="flex-grow">
+        <!-- Cabecera / Hero Section -->
+        <div class="bg-blue-600 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">La mejor tecnología a un clic</h1>
+                <p class="text-lg md:text-xl mb-8 font-light text-blue-100">Equipos de última generación, accesorios y mucho más con envío gratis.</p>
+                <a href="#productos" class="inline-block bg-white text-blue-600 font-semibold px-8 py-3 rounded-full hover:bg-gray-100 transition shadow-lg">Ver Productos</a>
+            </div>
+        </div>
+
+        <!-- Sección de Productos -->
+        <div id="productos" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">Productos Destacados</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Producto 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Laptop" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">Laptop Pro Ultra</h3>
+                        <p class="text-gray-500 text-sm mb-4 flex-grow">Procesador última gen, 16GB RAM, 512GB SSD.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-xl text-blue-600">$1,299</span>
+                            <button class="bg-blue-600 text-white px-4 py-2 rounded text-sm hover:bg-blue-700 transition">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Producto 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Smartphone" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">Smartphone Series X</h3>
+                        <p class="text-gray-500 text-sm mb-4 flex-grow">Cámara 108MP, Batería 5000mAh, pantalla OLED.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-xl text-blue-600">$799</span>
+                            <button class="bg-blue-600 text-white px-4 py-2 rounded text-sm hover:bg-blue-700 transition">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Auriculares" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">Auriculares NC 700</h3>
+                        <p class="text-gray-500 text-sm mb-4 flex-grow">Cancelación de ruido activa, 30h de autonomía.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-xl text-blue-600">$249</span>
+                            <button class="bg-blue-600 text-white px-4 py-2 rounded text-sm hover:bg-blue-700 transition">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Smartwatch" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">Smartwatch Fit 5</h3>
+                        <p class="text-gray-500 text-sm mb-4 flex-grow">Monitor cardíaco, GPS integrado, sumergible.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="font-bold text-xl text-blue-600">$199</span>
+                            <button class="bg-blue-600 text-white px-4 py-2 rounded text-sm hover:bg-blue-700 transition">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Acerca de -->
+            <div>
+                <h4 class="text-xl font-bold mb-4">TechStore</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">Somos tu tienda de confianza para encontrar los últimos y mejores productos tecnológicos del mercado, con garantías inigualables y a los mejores precios.</p>
+            </div>
+            <!-- Enlaces Rápidos -->
+            <div>
+                <h4 class="text-xl font-bold mb-4">Enlaces Rápidos</h4>
+                <ul class="text-gray-400 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-blue-400 transition">Términos y Condiciones</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Política de Privacidad</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Envíos y Devoluciones</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Centro de Ayuda</a></li>
+                </ul>
+            </div>
+            <!-- Contacto -->
+            <div>
+                <h4 class="text-xl font-bold mb-4">Atención al Cliente</h4>
+                <ul class="text-gray-400 text-sm space-y-2">
+                    <li>Email: soporte@techstore.com</li>
+                    <li>Teléfono: +123 456 7890</li>
+                    <li>Ubicación: Av. de la Tecnología 123, Ciudad</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-10 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2026 TechStore. Todos los derechos reservados.
+        </div>
+    </footer>
+</body>
+</html>
